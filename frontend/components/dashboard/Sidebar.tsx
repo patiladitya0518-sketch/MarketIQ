@@ -33,6 +33,11 @@ const menuItems = [
     icon: "◷",
   },
   {
+    label: "Research Lab",
+    route: "/research",
+    icon: "◉",
+  },
+  {
     label: "Settings",
     route: "/settings",
     icon: "⚙",

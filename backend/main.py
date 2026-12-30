@@ -21,6 +21,7 @@ from api.auth import router as auth_router
 from api.portfolio import router as portfolio_router
 from api.backtest import router as backtest_router
 from api.paper_trading import router as paper_trading_router
+from api.research import router as research_router
 
 
 # ==========================================================
@@ -189,3 +190,4 @@ app.include_router(auth_router)
 app.include_router(portfolio_router)
 app.include_router(backtest_router)
 app.include_router(paper_trading_router)
+app.include_router(research_router)
